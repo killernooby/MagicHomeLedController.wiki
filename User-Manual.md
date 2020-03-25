@@ -10,9 +10,9 @@
 2. This slider determines the speed of the function.
 ***
 ![Advanced Functions](https://github.com/killernooby/MagicHomeLedController/blob/master/Wiki/images/wiki-advanced.png)  
-1.
-2.
+1. Clicking this checkbox activates Ambiance mode. During Ambiance mode the program reads the section of the screen as setup in area 2, determines the average color and sets the color of the LED to that color.
+2. In this area you can setup the area for the Ambiance mode.
 3.
 ***
-![Setting](https://github.com/killernooby/MagicHomeLedController/blob/master/Wiki/images/wiki-functions.png)  
-1.
+![Setting](https://github.com/killernooby/MagicHomeLedController/blob/master/Wiki/images/wiki-settings.png)  
+1. In the text box you give the currently selected LED controller a custom name. Click save to confirm the name.
