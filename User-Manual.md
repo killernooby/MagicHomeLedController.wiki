@@ -11,8 +11,10 @@
 ***
 ![Advanced Functions](https://github.com/killernooby/MagicHomeLedController/blob/master/Wiki/images/wiki-advanced.png)  
 1. Clicking this checkbox activates Ambiance mode. During Ambiance mode the program reads the section of the screen as setup in area 2, determines the average color and sets the color of the LED to that color.  
-2. In this area you can setup the area for the Ambiance mode. You can set the starting X-coordinate. The width of bounding box and the amount of pixels to skip(stride). A stride of 1 means no skipping. Similarly for the Y-coordinate. You can set the height and stride for Y as well. The show region checkbox allows you to check if you have set up the region you wanted the average color from.
+2. In this area you can setup the area for the Ambiance mode. You can set the starting X-coordinate. The width of bounding box and the amount of pixels to skip(stride). A stride of 1 means no skipping. Similarly for the Y-coordinate. You can set the height and stride for Y as well. The show region checkbox allows you to check if you have set up the region you wanted the average color from.[[²|change-warning]]
 3. In this area are some tools to help you determine which coordinates you need to input. If you enable the Mouse Tracking checkbox coordinates and color under the mouse are shown.
 ***
 ![Setting](https://github.com/killernooby/MagicHomeLedController/blob/master/Wiki/images/wiki-settings.png)  
 1. In the text box you give the currently selected LED controller a custom name. Click save to confirm the name.
+2. In this area you can setup the color tuning. Each base color modifier can be changed as needed. Clicking the button will change the modification method. Currently available methods are:  Addition and multiplication.[[²|change-warning]]  
+[²](change-warning) If you change values used in Ambiance mode while it is running, the code running Ambiance mode may crash and need to be re-enabled manually.
